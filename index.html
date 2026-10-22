@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=4" />
+  <link rel="stylesheet" href="assets/style.css?v=5" />
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="a11y.skip">跳到主要内容</a>
@@ -42,6 +42,7 @@
         <a href="#about" data-i18n="nav.about">关于</a>
         <a href="#content" data-i18n="nav.content">内容</a>
         <a href="#works" data-i18n="nav.works">作品</a>
+        <a href="#brands" data-i18n="nav.brands">合作</a>
         <a href="#follow" data-i18n="nav.follow">关注</a>
       </nav>
 
@@ -105,46 +106,59 @@
           <h2 data-i18n="about.title">一道关于 AI 的电波</h2>
         </div>
         <div class="about-body">
-          <p data-i18n="about.body">蒸汽电波 VaporTech 是一个聚焦 AI 创作的内容厂牌，主阵地在抖音。我们把最新的 AI 工具拆开、玩透，再用蒸汽波的霓虹审美，重新拼成一条条好看又好懂的视频：AI 测评、AI 绘画、稀奇古怪的 AI 玩法，全在这道频率上播出。</p>
+          <p data-i18n="about.body">蒸汽电波 VaporTech 是一个聚焦 AI 创作的内容厂牌，主阵地在抖音。我们紧跟每一波 AI 热潮，把新工具拆开、玩透，再用蒸汽波的霓虹审美，做成好看又好懂的视频，也用它探索新的内容样式。</p>
           <ul class="stats">
-            <li><span class="num" data-i18n="stat.fansN">114.3万</span><span class="lab" data-i18n="stat.fans">抖音粉丝</span></li>
-            <li><span class="num" data-i18n="stat.likesN">975.6万</span><span class="lab" data-i18n="stat.likes">总获赞</span></li>
-            <li><span class="num" data-i18n="stat.worksN">46</span><span class="lab" data-i18n="stat.works">作品</span></li>
+            <li><span class="num" data-i18n="stat.fansN">112.9万</span><span class="lab" data-i18n="stat.fans">抖音粉丝</span></li>
+            <li><span class="num" data-i18n="stat.likesN">1017.4万</span><span class="lab" data-i18n="stat.likes">总获赞</span></li>
+            <li><span class="num" data-i18n="stat.worksN">65</span><span class="lab" data-i18n="stat.works">作品</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- CONTENT / 栏目 -->
+    <!-- CONTENT / 热潮路线：每一波 AI 热潮一张卡，最后一张是「下一站」 -->
     <section class="content" id="content">
       <div class="sec-head reveal">
-        <p class="eyebrow"><span class="dot">&#9654;</span><span data-i18n="content.eyebrow">在播什么</span></p>
-        <h2 data-i18n="content.title">这道频率上，播点什么</h2>
+        <p class="eyebrow"><span class="dot">&#9654;</span><span data-i18n="content.eyebrow">一路追着热潮</span></p>
+        <h2 data-i18n="content.title">AI 的每一波热潮，我们都在现场</h2>
+        <p class="sec-lead" data-i18n="content.lead">新工具一出来就拆开玩透，再用它探索新的内容样式。</p>
       </div>
-      <!-- 三个栏目，可按真实方向修改文案 -->
-      <div class="cards">
-        <article class="card card-pink reveal">
-          <div class="card-ico" aria-hidden="true">
-            <svg viewBox="0 0 32 32" fill="none"><rect x="3" y="6" width="26" height="20" rx="3" stroke="currentColor" stroke-width="2"/><path d="M14 12.5l6 3.5-6 3.5z" fill="currentColor"/></svg>
-          </div>
-          <h3 data-i18n="content.c1t">AI 视频创作</h3>
-          <p data-i18n="content.c1d">用 AI 把脑洞变成能看的画面，从分镜、生成到成片，一条龙玩给你看。</p>
-        </article>
-        <article class="card card-cyan reveal">
-          <div class="card-ico" aria-hidden="true">
-            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="13" r="2" fill="currentColor"/><circle cx="20" cy="11" r="2" fill="currentColor"/><circle cx="21" cy="19" r="2" fill="currentColor"/></svg>
-          </div>
-          <h3 data-i18n="content.c2t">AI 视觉绘画</h3>
-          <p data-i18n="content.c2d">霓虹、赛博、复古未来，这里是 AI 绘画的审美实验场，也是这套头像的来处。</p>
-        </article>
-        <article class="card card-purple reveal">
-          <div class="card-ico" aria-hidden="true">
-            <svg viewBox="0 0 32 32" fill="none"><path d="M20 6l6 6-3 3-6-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 9L6 20v6h6L23 15" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-          </div>
-          <h3 data-i18n="content.c3t">AI 工具玩法</h3>
-          <p data-i18n="content.c3d">新工具第一时间拆给你看，把官方没说的用法，玩出不一样的花样。</p>
-        </article>
-      </div>
+      <ol class="cards waves">
+        <li class="card card-pink reveal">
+          <span class="wave-no" aria-hidden="true">01</span>
+          <h3 data-i18n="content.w1t">DeepSeek 玩法</h3>
+          <p data-i18n="content.w1d">国产大模型出圈的第一时间，把它玩出各种花样。</p>
+        </li>
+        <li class="card card-cyan reveal">
+          <span class="wave-no" aria-hidden="true">02</span>
+          <h3 data-i18n="content.w2t">OpenClaw 热潮</h3>
+          <p data-i18n="content.w2d">一个人用 AI 当导演，开一家动画公司。</p>
+          <p class="wave-ex" data-i18n="content.w2e">MaxClaw 一人动画公司 · 26.8万</p>
+        </li>
+        <li class="card card-purple reveal">
+          <span class="wave-no" aria-hidden="true">03</span>
+          <h3 data-i18n="content.w3t">AIGC 视频和图像</h3>
+          <p data-i18n="content.w3d">AI 演技、AI 短剧、一镜到底，把脑洞变成影视级画面。</p>
+          <p class="wave-ex" data-i18n="content.w3e">「这真的不是演员？」· 124.2万</p>
+        </li>
+        <li class="card card-pink reveal">
+          <span class="wave-no" aria-hidden="true">04</span>
+          <h3 data-i18n="content.w4t">Vibe coding</h3>
+          <p data-i18n="content.w4d">不会写代码也能做产品，修图 App、小游戏，说出来就能做出来。</p>
+          <p class="wave-ex" data-i18n="content.w4e">用 AI 做修图 App · 76.0万</p>
+        </li>
+        <li class="card card-cyan reveal">
+          <span class="wave-no" aria-hidden="true">05</span>
+          <h3 data-i18n="content.w5t">Agent</h3>
+          <p data-i18n="content.w5d">让 AI 替你干活：求职、开会、做汇报。</p>
+          <p class="wave-ex" data-i18n="content.w5e">AI 帮你改简历 · 141.8万</p>
+        </li>
+        <li class="card card-purple wave-next reveal">
+          <span class="wave-no" aria-hidden="true">NEXT</span>
+          <h3 data-i18n="content.w6t">下一站</h3>
+          <p data-i18n="content.w6d">Personal agent 横评，以及正在探索的数字人：在控制成本的前提下，玩出更多内容形式。</p>
+        </li>
+      </ol>
     </section>
 
     <!-- WORKS / 作品精选 -->
@@ -157,50 +171,82 @@
 
       <!-- 5 条真实抖音视频。替换：href=分享链接，img=封面，data-i18n=work.N 标题，work.Nv=播放量 -->
       <div class="work-grid">
-        <a class="work reveal" href="https://v.douyin.com/m03beOSm7CA/" target="_blank" rel="noopener">
-          <h3 class="work-title" data-i18n="work.1">「邪门」软件，逼疯五亿人</h3>
+        <a class="work reveal" href="https://v.douyin.com/sewCY7rKQ0I/" target="_blank" rel="noopener">
+          <h3 class="work-title" data-i18n="work.1">看不懂的体检报告？AI 帮你读</h3>
           <div class="work-cover">
-            <img src="assets/works/1.jpg" alt="" width="315" height="384" loading="lazy" />
+            <img src="assets/works/1.jpg" alt="" width="315" height="420" loading="lazy" />
             <span class="play" aria-hidden="true">&#9654;</span>
-            <span class="views" data-i18n="work.1v">80.0万</span>
+            <span class="views" data-i18n="work.1v">554.8万</span>
           </div>
         </a>
-        <a class="work reveal" href="https://v.douyin.com/sewCY7rKQ0I/" target="_blank" rel="noopener">
-          <h3 class="work-title" data-i18n="work.2">看不懂的体检报告？AI 帮你读</h3>
+        <a class="work reveal" href="https://www.douyin.com/video/7666022805359693108" target="_blank" rel="noopener">
+          <h3 class="work-title" data-i18n="work.2">投了上百份简历没回音？用 AI 破局</h3>
           <div class="work-cover">
-            <img src="assets/works/2.jpg" alt="" width="315" height="384" loading="lazy" />
+            <img src="assets/works/2.jpg" alt="" width="315" height="420" loading="lazy" />
             <span class="play" aria-hidden="true">&#9654;</span>
-            <span class="views" data-i18n="work.2v">554.8万</span>
+            <span class="views" data-i18n="work.2v">141.8万</span>
+          </div>
+        </a>
+        <a class="work reveal" href="https://www.douyin.com/video/7664118919897491195" target="_blank" rel="noopener">
+          <h3 class="work-title" data-i18n="work.3">这真的不是演员？AI 有了演技</h3>
+          <div class="work-cover">
+            <img src="assets/works/3.jpg" alt="" width="315" height="420" loading="lazy" />
+            <span class="play" aria-hidden="true">&#9654;</span>
+            <span class="views" data-i18n="work.3v">124.2万</span>
+          </div>
+        </a>
+        <a class="work reveal" href="https://www.douyin.com/video/7678898189621087498" target="_blank" rel="noopener">
+          <h3 class="work-title" data-i18n="work.4">旅拍回来，顺手用 AI 做了个修图 App</h3>
+          <div class="work-cover">
+            <img src="assets/works/4.jpg" alt="" width="315" height="420" loading="lazy" />
+            <span class="play" aria-hidden="true">&#9654;</span>
+            <span class="views" data-i18n="work.4v">76.0万</span>
           </div>
         </a>
         <a class="work reveal" href="https://v.douyin.com/P-LdXVosImE/" target="_blank" rel="noopener">
-          <h3 class="work-title" data-i18n="work.3">一个人开动画公司，用 MaxClaw 当导演</h3>
+          <h3 class="work-title" data-i18n="work.5">一个人开动画公司，用 MaxClaw 当导演</h3>
           <div class="work-cover">
-            <img src="assets/works/3.jpg" alt="" width="315" height="384" loading="lazy" />
+            <img src="assets/works/5.jpg" alt="" width="315" height="420" loading="lazy" />
             <span class="play" aria-hidden="true">&#9654;</span>
-            <span class="views" data-i18n="work.3v">26.8万</span>
-          </div>
-        </a>
-        <a class="work reveal" href="https://v.douyin.com/DQgRtQhdx8k/" target="_blank" rel="noopener">
-          <h3 class="work-title" data-i18n="work.4">这份 PPT，漂亮得不像 AI 做的</h3>
-          <div class="work-cover">
-            <img src="assets/works/4.jpg" alt="" width="315" height="384" loading="lazy" />
-            <span class="play" aria-hidden="true">&#9654;</span>
-            <span class="views" data-i18n="work.4v">46.9万</span>
-          </div>
-        </a>
-        <a class="work reveal" href="https://v.douyin.com/Z153QJ7Zq3w/" target="_blank" rel="noopener">
-          <h3 class="work-title" data-i18n="work.5">AI 进化出「夜生活」了？</h3>
-          <div class="work-cover">
-            <img src="assets/works/5.jpg" alt="" width="315" height="384" loading="lazy" />
-            <span class="play" aria-hidden="true">&#9654;</span>
-            <span class="views" data-i18n="work.5v">54.9万</span>
+            <span class="views" data-i18n="work.5v">26.8万</span>
           </div>
         </a>
       </div>
 
       <div class="works-foot reveal">
-        <a class="btn btn-primary" href="https://v.douyin.com/57qH8FmbsdQ/" target="_blank" rel="noopener" data-i18n="works.all">在抖音看全部 46 个作品 &#8594;</a>
+        <a class="btn btn-primary" href="https://v.douyin.com/57qH8FmbsdQ/" target="_blank" rel="noopener" data-i18n="works.all">在抖音看全部 65 个作品 &#8594;</a>
+      </div>
+    </section>
+
+    <!-- BRANDS / 品牌合作：合作品牌名单需确认可公开后再增删 -->
+    <section class="brands" id="brands">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="dot">&#9733;</span><span data-i18n="brands.eyebrow">品牌合作</span></p>
+        <h2 data-i18n="brands.title">把产品讲进一个真实场景</h2>
+        <p class="sec-lead" data-i18n="brands.lead">产品不当主角：一个真实痛点，一个 AI 解法，植入自然，流量也成立。</p>
+      </div>
+      <ul class="brand-wall reveal" aria-label="合作过的品牌" data-i18n-aria="brands.wall">
+        <li>豆包</li><li>TRAE</li><li>MiniMax</li><li>RunningHub</li><li>蚂蚁阿福</li><li>云知声</li><li>小云雀</li><li>Marvis</li><li>AIVA</li><li>Agnes</li>
+      </ul>
+      <div class="cards">
+        <article class="card card-pink reveal">
+          <h3 data-i18n="brands.c1t">痛点测评</h3>
+          <p data-i18n="brands.c1d">从一个生活或工作难题切入，产品是解题的工具。适合功能型产品。</p>
+          <p class="wave-ex" data-i18n="brands.c1e">体检报告解读 · 554.8万</p>
+        </article>
+        <article class="card card-cyan reveal">
+          <h3 data-i18n="brands.c2t">AI 定制短片</h3>
+          <p data-i18n="brands.c2d">用 AI 影像做广告片级画面，成本和周期都低于实拍。</p>
+          <p class="wave-ex" data-i18n="brands.c2e">「这真的不是演员？」· 124.2万</p>
+        </article>
+        <article class="card card-purple reveal">
+          <h3 data-i18n="brands.c3t">系列栏目</h3>
+          <p data-i18n="brands.c3d">围绕一个产品做多期内容，从不同场景持续触达。</p>
+          <p class="wave-ex" data-i18n="brands.c3e">豆包 Agent 办公系列</p>
+        </article>
+      </div>
+      <div class="works-foot reveal">
+        <button class="btn btn-primary" type="button" data-wx="qianpai857" data-i18n="brands.cta">商务合作 · 微信 qianpai857</button>
       </div>
     </section>
 
@@ -257,6 +303,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/main.js?v=4"></script>
+  <script src="assets/main.js?v=5"></script>
 </body>
 </html>
